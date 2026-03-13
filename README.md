@@ -7,7 +7,7 @@ A 2-hour hands-on workshop for researchers and library staff at research univers
 This workshop introduces [Apptainer](https://apptainer.org/) (formerly Singularity), the container platform designed for shared computing and High-Performance Computing (HPC) environments. Participants will progress from understanding containerization concepts to building and running a reproducible biomedical data analysis pipeline inside a container.
 
 **Duration:** 2 Hours
-**Target Audience:** Medical library staff, researchers, and bioinformaticians utilizing shared computing resources
+**Target Audience:** Students, staff, researchers, faculty, and bioinformaticians utilizing shared computing resources
 
 ## Prerequisites
 
