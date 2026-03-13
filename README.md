@@ -1,13 +1,16 @@
 # Introduction to Apptainer for Reproducible Biomedical Research
 
-A 2-hour hands-on workshop for researchers and library staff at research universities.
-
 ## Workshop Overview
 
-This workshop introduces [Apptainer](https://apptainer.org/) (formerly Singularity), the container platform designed for shared computing and High-Performance Computing (HPC) environments. Participants will progress from understanding containerization concepts to building and running a reproducible biomedical data analysis pipeline inside a container.
+Bridge the "it works on my machine" gap with portable, HPC-ready research environments.
+
+In biomedical research, computational reproducibility is often hindered by complex software dependencies and restrictive high-performance computing (HPC) environments. While Docker is the industry standard for containerization, Apptainer (formerly Singularity) is the gold standard for secure, multi-user research clusters.
+
+This 2-hour, hands-on workshop demystifies containerization for the life sciences. We will move from basic concepts to building a custom, lightweight Linux container specifically for biomedical data science. Using a real-world diabetes analysis pipeline, you will learn how to "freeze" your entire computational environment into a single, portable file that can be shared with collaborators or moved from your laptop to a supercomputer without installation errors.
+
+What you will build: A reproducible analysis pipeline that binds local data into a custom-built container image to produce validated research outputs.
 
 **Duration:** 2 Hours
-**Target Audience:** Students, staff, researchers, faculty, and bioinformaticians utilizing shared computing resources
 
 ## Prerequisites
 
