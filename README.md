@@ -1,4 +1,4 @@
-# Introduction to Apptainer for Reproducible Biomedical Research
+# Practical Apptainer for Reproducible Biomedical Research
 
 ## Workshop Overview
 
