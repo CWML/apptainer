@@ -1,0 +1,25 @@
+Bootstrap: docker
+From: python:3.10-slim
+
+%post
+    # Install system utilities
+    apt-get update && apt-get install -y --no-install-recommends procps
+    rm -rf /var/lib/apt/lists/*
+
+    # Install Python data science libraries
+    pip install --no-cache-dir pandas seaborn matplotlib
+
+%environment
+    # Prevent locale warnings
+    export LC_ALL=C
+    # Matplotlib needs a writable config directory
+    export MPLCONFIGDIR=/tmp
+
+%runscript
+    echo "Starting the Reproducible Biomedical Pipeline..."
+    python3 "$@"
+
+%labels
+    Author MedicalLibraryTeam
+    Version v1.0
+    Description Data science environment for biomedical analysis
