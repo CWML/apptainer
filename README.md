@@ -75,7 +75,7 @@ sudo apt install -y software-properties-common
 sudo add-apt-repository -y ppa:apptainer/ppa
 sudo apt update
 sudo apt install -y apptainer
-g
+
 # 2. Test that you can pull a container image
 apptainer pull test.sif docker://alpine:latest
 
@@ -84,6 +84,10 @@ apptainer exec test.sif echo "Setup check passed!"
 
 # 4. Clean up
 rm test.sif
+
+# 5. Download the dataset (see part4-pipeline/data/README.md for details)
+#    Then verify it's in place:
+ls part4-pipeline/data/diabetes.csv
 ```
 
 **Expected results:**
@@ -96,16 +100,6 @@ rm test.sif
 | 5 | File listed (after downloading from Kaggle) |
 
 If any step fails, see the [detailed setup guide](setup/README.md) for troubleshooting.
-
-## Learning Objectives
-
-By the end of this workshop, participants will be able to:
-
-1. **Explain** core containerization concepts and identify why Apptainer is preferred over Docker in HPC and shared research environments (rootless execution, security, portability).
-2. **Execute** fundamental Apptainer CLI commands to pull images from external registries (like Docker Hub), explore containers interactively, and run commands within them.
-3. **Author** an Apptainer Definition File (`.def`) to build a custom, lightweight Linux container image with specific biomedical data science dependencies.
-4. **Run** a reproducible data science pipeline by binding local biomedical data into an Apptainer container, processing it, and extracting visualized results.
-5. **Apply** reproducibility best practices including documenting computational environments, managing data provenance, and sharing portable container images.
 
 ## Workshop Schedule (120 Minutes)
 
