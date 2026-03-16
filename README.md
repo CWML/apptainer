@@ -69,7 +69,14 @@ Run these commands to confirm your environment is ready:
 # 1. Verify installation
 apptainer --version
 
-# 2. Test image pull
+# If Apptainer is missing in Codespaces, install it:
+sudo apt update
+sudo apt install -y software-properties-common
+sudo add-apt-repository -y ppa:apptainer/ppa
+sudo apt update
+sudo apt install -y apptainer
+
+# 2. Test that you can pull a container image
 apptainer pull test.sif docker://alpine:latest
 
 # 3. Test execution

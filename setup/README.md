@@ -22,6 +22,14 @@ In the Codespace terminal:
 
 ```bash
 apptainer --version
+
+# If Apptainer is missing, install it:
+sudo apt update
+sudo apt install -y software-properties-common
+sudo add-apt-repository -y ppa:apptainer/ppa
+sudo apt update
+sudo apt install -y apptainer
+
 apptainer exec docker://alpine:latest echo "Apptainer is working!"
 ```
 

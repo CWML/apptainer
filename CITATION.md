@@ -2,7 +2,7 @@
 
 If you use or adapt these workshop materials, please cite this repository:
 
-> Introduction to Apptainer for Reproducible Biomedical Research. Workshop materials. Available at: https://github.com/[organization]/apptainer
+> Introduction to Apptainer for Reproducible Biomedical Research. Workshop materials. Available at: https://github.com/CWML/apptainer
 
 ## References
 
