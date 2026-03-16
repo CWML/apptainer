@@ -75,7 +75,7 @@ sudo apt install -y software-properties-common
 sudo add-apt-repository -y ppa:apptainer/ppa
 sudo apt update
 sudo apt install -y apptainer
-
+g
 # 2. Test that you can pull a container image
 apptainer pull test.sif docker://alpine:latest
 
