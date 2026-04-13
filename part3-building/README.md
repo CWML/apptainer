@@ -133,6 +133,10 @@ apptainer cache clean
 ## Exercises
 
 1. Add the `scipy` library to the `%post` section and rebuild. What changes in the output?
+
+   ```bash
+   apptainer build --fakeroot biomed-viz.sif biomed-viz.def
+   ```
 2. Use `apptainer inspect --deffile biomed-viz.sif` to verify your definition file is embedded in the image.
 3. Open an interactive shell in the image and verify the Python version and installed packages:
    ```bash
