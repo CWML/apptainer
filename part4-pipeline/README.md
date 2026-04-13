@@ -57,14 +57,6 @@ For explicit control (and best practice), use the `--bind` or `-B` flag:
 
 This means: "Make `<host_path>` on my machine accessible at `<container_path>` inside the container."
 
-In this workshop, from the `part4-pipeline/` directory:
-
-```bash
---bind $(pwd):/app
-```
-
-`$(pwd)` resolves to your current directory (e.g. `/workspaces/apptainer/part4-pipeline`), making it available at `/app` inside the container. The script reads from `/app/data/diabetes.csv` and writes to `/app/output/` — which are your real files on disk.
-
 ## 4.5 Run the Pipeline
 
 Make sure you are in the `part4-pipeline/` directory:
