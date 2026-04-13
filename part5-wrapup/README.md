@@ -97,11 +97,11 @@ You're already on Linux. Build and run everything directly on the cluster.
 
 In this workshop you:
 
-1. Learned why containerization matters for reproducible research
-2. Pulled and explored container images using the Apptainer CLI
-3. Wrote a Definition File to create a custom research environment
-4. Ran a complete biomedical data analysis pipeline inside a container
-5. Produced reproducible results that anyone can recreate
+1. **Explained** the core differences between containers and virtual machines, and why Apptainer is preferred over Docker in secure HPC environments
+2. **Executed** fundamental Apptainer CLI commands to pull remote images, explore containers interactively, and run non-interactive commands
+3. **Constructed** an Apptainer Definition File (`.def`) to build a custom Linux environment containing specific biomedical libraries
+4. **Analyzed** a biomedical dataset by binding local data into a containerized pipeline and extracting reproducible visualized results
+5. **Evaluated** a research workflow's reproducibility based on environment documentation, image portability, and data provenance
 
 ## Housekeeping: Cleaning Up
 
