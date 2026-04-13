@@ -141,10 +141,18 @@ Anyone can take these three components — the data, the code, and the `.sif` fi
 
 1. Modify `analyze.py` to create a second plot (e.g., Age vs. Glucose). Rerun the pipeline — you don't need to rebuild the container because the code is bind-mounted.
 
+   The second plot code is already in `analyze.py`, just commented out. Select the block and uncomment it:
+   - **Mac:** `Cmd+K, Cmd+U`
+   - **Windows/Linux:** `Ctrl+K, Ctrl+U`
+
+   To re-comment a selection: `Cmd+K, Cmd+C` (Mac) or `Ctrl+K, Ctrl+C` (Windows/Linux).
+
 2. Run the pipeline using `exec` instead of `run`:
    ```bash
    apptainer exec --bind $(pwd):/app --pwd /app biomed-viz.sif python3 analyze.py
    ```
    What is the difference?
+
+   `run` executes the `%runscript` defined in the `.def` file — in this case it prints `"Starting the Reproducible Biomedical Pipeline..."` before calling `python3`. `exec` bypasses the runscript entirely and runs your command directly, so no banner appears. Use `run` when the image has a defined entry point; use `exec` when you want full control over what runs.
 
 3. Try running the analysis *without* a bind mount. What happens? Why?
