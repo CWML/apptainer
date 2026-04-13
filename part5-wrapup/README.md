@@ -166,5 +166,5 @@ For long-term reproducibility, share the `.def` file alongside the `.sif` image.
 ### Yale HPC Resources
 - Yale Center for Research Computing: https://research.computing.yale.edu/
 - YCRC documentation (clusters, software, storage): https://docs.ycrc.yale.edu/
-- YCRC offers training workshops and office hours — check the training section of the site for upcoming sessions
+- YCRC training (instructor-led workshops and self-guided learning): https://research.computing.yale.edu/training-overview
 - For cluster-specific Apptainer guidance, contact the YCRC support team
