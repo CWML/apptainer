@@ -115,7 +115,6 @@ If any step fails, see the [detailed setup guide](setup/README.md) for troublesh
 ```
 apptainer/
 ├── README.md                 # This file — workshop landing page
-├── LICENSE
 ├── CITATION.md
 ├── .devcontainer/            # GitHub Codespaces configuration
 ├── setup/                    # Pre-workshop setup guide (all platforms)
@@ -130,10 +129,6 @@ apptainer/
 │   └── output/               # Directory for pipeline results
 └── part5-wrapup/             # Best practices and next steps
 ```
-
-## License
-
-See [LICENSE](LICENSE) for details.
 
 ## Citation
 
