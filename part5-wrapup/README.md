@@ -163,6 +163,8 @@ For long-term reproducibility, share the `.def` file alongside the `.sif` image.
 - ENCORE: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE
 - The Turing Way: https://the-turing-way.netlify.app/
 
-### Your Institution's HPC Resources
-- Contact your research computing team for cluster-specific guidance on using Apptainer
-- Many institutions offer office hours or consultations for containerization help
+### Yale HPC Resources
+- Yale Center for Research Computing: https://research.computing.yale.edu/
+- YCRC documentation (clusters, software, storage): https://docs.ycrc.yale.edu/
+- YCRC offers training workshops and office hours — check the training section of the site for upcoming sessions
+- For cluster-specific Apptainer guidance, contact the YCRC support team
