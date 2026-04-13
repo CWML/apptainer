@@ -78,25 +78,25 @@ def main():
     plt.savefig(OUTPUT_PLOT, dpi=300)
     print(f"Plot saved to {OUTPUT_PLOT}")
 
-    # Generate second visualization
-    print("Generating Age vs. Glucose scatter plot...")
-    df_clean2 = df[(df["Glucose"] > 0)].copy()
-    plt.figure(figsize=(8, 6))
-    sns.scatterplot(
-        data=df_clean2,
-        x="Age",
-        y="Glucose",
-        hue="Outcome",
-        palette="Set1",
-        alpha=0.7,
-    )
-    plt.title("Patient Age vs. Plasma Glucose Concentration")
-    plt.xlabel("Age (years)")
-    plt.ylabel("Plasma Glucose (mg/dL)")
-    plt.legend(title="Diabetes Outcome", labels=["Negative (0)", "Positive (1)"])
-    plt.tight_layout()
-    plt.savefig(OUTPUT_PLOT2, dpi=300)
-    print(f"Plot saved to {OUTPUT_PLOT2}")
+    # Exercise: uncomment the block below to generate a second plot (Age vs. Glucose)
+    # print("Generating Age vs. Glucose scatter plot...")
+    # df_clean2 = df[(df["Glucose"] > 0)].copy()
+    # plt.figure(figsize=(8, 6))
+    # sns.scatterplot(
+    #     data=df_clean2,
+    #     x="Age",
+    #     y="Glucose",
+    #     hue="Outcome",
+    #     palette="Set1",
+    #     alpha=0.7,
+    # )
+    # plt.title("Patient Age vs. Plasma Glucose Concentration")
+    # plt.xlabel("Age (years)")
+    # plt.ylabel("Plasma Glucose (mg/dL)")
+    # plt.legend(title="Diabetes Outcome", labels=["Negative (0)", "Positive (1)"])
+    # plt.tight_layout()
+    # plt.savefig(OUTPUT_PLOT2, dpi=300)
+    # print(f"Plot saved to {OUTPUT_PLOT2}")
 
     print("\nPipeline complete. Check the ./output/ directory for results.")
 
