@@ -4,6 +4,8 @@
 
 This dataset is originally from the **National Institute of Diabetes and Digestive and Kidney Diseases**. It contains diagnostic measurements for 768 female patients of Pima Indian heritage, aged 21 and older, collected to predict the onset of diabetes.
 
+The file `diabetes.csv` is included in this repository — no download required.
+
 ## Variables
 
 | Column | Description | Units |
@@ -22,45 +24,13 @@ This dataset is originally from the **National Institute of Diabetes and Digesti
 
 Several variables use `0` to represent missing values. This is **not** a valid physiological reading for BMI, Blood Pressure, Glucose, Skin Thickness, or Insulin. The analysis script filters these before visualization.
 
-## How to Retrieve the Data
+## Verify the File
 
-The dataset is available from multiple open-access sources. Choose one of the following methods:
-
-### Option A: Kaggle (recommended)
-
-1. Go to: https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database
-2. Click **Download** (you will need a free Kaggle account)
-3. Unzip the downloaded file
-4. Copy `diabetes.csv` into this `data/` directory
-
-### Option B: Kaggle CLI
-
-If you have the [Kaggle CLI](https://github.com/Kaggle/kaggle-api) installed:
+Confirm the file is in the correct location:
 
 ```bash
-kaggle datasets download -d uciml/pima-indians-diabetes-database
-unzip pima-indians-diabetes-database.zip -d .
-rm pima-indians-diabetes-database.zip
-```
-
-### Option C: UCI Machine Learning Repository
-
-1. Go to: https://archive.ics.uci.edu/dataset/34/diabetes
-2. Download the dataset files
-3. The data may require minor formatting to match the expected CSV column headers listed above
-
-## Verify Your Download
-
-After downloading, confirm the file is in the correct location:
-
-```bash
-ls -l diabetes.csv
-```
-
-Check the first few lines:
-
-```bash
-head -5 diabetes.csv
+ls -l data/diabetes.csv
+head -5 data/diabetes.csv
 ```
 
 Expected output:

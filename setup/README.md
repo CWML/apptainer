@@ -33,12 +33,6 @@ sudo apt install -y apptainer
 apptainer exec docker://alpine:latest echo "Apptainer is working!"
 ```
 
-### Step 3: Download the Dataset
-
-Follow the instructions in [part4-pipeline/data/README.md](../part4-pipeline/data/README.md) to download the Pima Indians Diabetes dataset from Kaggle.
-
-> **Tip:** You can upload the downloaded CSV directly into the Codespace by dragging it into the file explorer panel, or using the terminal.
-
 ### Codespace Free Tier Notes
 
 - GitHub provides **120 core-hours/month** free (60 hours on a 2-core machine)
@@ -77,10 +71,6 @@ cd apptainer
 mkdir -p part4-pipeline/output
 ```
 
-### Step 4: Download the Dataset
-
-Follow the instructions in [part4-pipeline/data/README.md](../part4-pipeline/data/README.md).
-
 > **Note:** If your cluster restricts internet access on compute nodes, run `pull` and `build` commands from a login node.
 
 ---
@@ -98,10 +88,6 @@ git clone https://github.com/j-demayo/apptainer.git
 cd apptainer
 mkdir -p part4-pipeline/output
 ```
-
-### Step 3: Download the Dataset
-
-Follow the instructions in [part4-pipeline/data/README.md](../part4-pipeline/data/README.md).
 
 ### macOS Users
 
@@ -136,7 +122,7 @@ apptainer exec test.sif echo "Setup check passed!"
 # 4. Clean up
 rm test.sif
 
-# 5. Dataset is downloaded
+# 5. Dataset is present (ships with the repo)
 ls part4-pipeline/data/diabetes.csv
 ```
 

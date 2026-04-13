@@ -5,8 +5,7 @@
 part4-pipeline/output/*.png
 part4-pipeline/output/*.txt
 
-# Dataset (participants download this themselves)
-part4-pipeline/data/diabetes.csv
+# Dataset zip archives (the CSV ships with the repo)
 part4-pipeline/data/*.zip
 
 # Apptainer cache
@@ -23,3 +22,4 @@ Thumbs.db
 # Python
 __pycache__/
 *.pyc
+instructor_note.md

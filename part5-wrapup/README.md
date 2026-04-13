@@ -3,6 +3,96 @@
 **Duration:** 5 minutes
 **Format:** Discussion
 
+## Your Research Workflow Beyond This Workshop
+
+The skills you practiced today map directly onto how containerized research works in the real world. Below are checklists for the four most common setups. Find the one that matches how you work.
+
+---
+
+### Which path fits you?
+
+| I have... | Use this path |
+|-----------|--------------|
+| Mac or Windows + HPC cluster access | [Path 1: Codespace → HPC](#path-1-codespace--hpc-recommended-for-most-researchers) |
+| Mac or Windows, no HPC | [Path 2: Codespace only](#path-2-codespace-only-no-hpc) |
+| Mac or Windows, want fully local setup | [Path 3: Local VM → HPC](#path-3-local-vm--hpc-no-codespace) |
+| Already on Linux / SSH'd into cluster | [Path 4: HPC directly](#path-4-hpc-only) |
+
+---
+
+### Path 1: Codespace → HPC (Recommended for most researchers)
+
+Build and test your container in Codespaces, then move the `.sif` to the cluster for real compute jobs.
+
+**Setup (once per project):**
+- [ ] Create a GitHub repo for your project
+- [ ] Add a `.devcontainer/` configuration (copy from this workshop repo)
+- [ ] Open a Codespace — Apptainer is ready in ~3-5 minutes
+
+**For each new analysis environment:**
+- [ ] Write your `.def` file in the Codespace editor
+- [ ] Build: `apptainer build --fakeroot my-env.sif my-env.def`
+- [ ] Test locally: `apptainer exec my-env.sif python my_script.py`
+- [ ] Commit the `.def` file to Git (not the `.sif` — it's too large)
+- [ ] Copy the `.sif` to the cluster: `scp my-env.sif yournetid@cluster.university.edu:~/containers/`
+
+**Running on the cluster:**
+- [ ] SSH into the cluster
+- [ ] Clone your repo: `git clone https://github.com/yourname/yourproject.git`
+- [ ] Run with bind mount: `apptainer run --bind $(pwd):/app --pwd /app ~/containers/my-env.sif my_script.py`
+- [ ] Submit via SLURM: add `apptainer run ...` inside your `#SBATCH` job script
+
+---
+
+### Path 2: Codespace only (no HPC)
+
+Everything runs in the Codespace. Good for learning, lighter analyses, or if you don't have cluster access yet.
+
+- [ ] Open a Codespace on your repo
+- [ ] Write your `.def` file, build, and test — all in the same environment
+- [ ] Use bind mounts to keep data and results in your repo directory
+- [ ] View output images by clicking them in the VS Code file explorer (the `open` command won't work — click the file instead)
+- [ ] Commit your `.def` file and results to Git before closing the Codespace
+- [ ] Remember: Codespaces pause after 30 min of inactivity and are deleted after prolonged idle; don't store anything you haven't pushed
+
+---
+
+### Path 3: Local VM → HPC (no Codespace)
+
+For researchers who want a fully offline development environment on their own machine.
+
+**Mac users:**
+- [ ] Install [Lima](https://lima-vm.io/): `brew install lima`
+- [ ] Start a Linux VM: `limactl start` then `limactl shell default`
+- [ ] Inside Lima: install Apptainer via the [official guide](https://apptainer.org/docs/admin/main/installation.html)
+
+**Windows users:**
+- [ ] Enable WSL2 and install Ubuntu from the Microsoft Store
+- [ ] Inside WSL2: install Apptainer via the [official guide](https://apptainer.org/docs/admin/main/installation.html)
+
+**After Apptainer is running locally:**
+- [ ] Clone your project repo
+- [ ] Write and build your `.def` file: `apptainer build --fakeroot my-env.sif my-env.def`
+- [ ] Test locally with your data
+- [ ] Copy `.sif` to cluster: `scp my-env.sif yournetid@cluster.university.edu:~/containers/`
+- [ ] Commit the `.def` file to Git
+
+---
+
+### Path 4: HPC only
+
+You're already on Linux. Build and run everything directly on the cluster.
+
+- [ ] SSH into the cluster
+- [ ] Load Apptainer: `module load apptainer`
+- [ ] Clone your repo: `git clone https://github.com/yourname/yourproject.git`
+- [ ] Build from a **login node** (compute nodes often lack internet): `apptainer build --fakeroot my-env.sif my-env.def`
+- [ ] Test interactively: `apptainer shell my-env.sif`
+- [ ] Run in a job: add `apptainer run --bind ...` to your SLURM `#SBATCH` script
+- [ ] If `--fakeroot` is unavailable, ask your sysadmin to enable it, or build in Codespaces and `scp` the `.sif` over
+
+---
+
 ## What You Accomplished
 
 In this workshop you:

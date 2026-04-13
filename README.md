@@ -31,7 +31,6 @@ By the end of this workshop, participants will be able to:
 
 ### Required Accounts
 * **GitHub account** (free): Needed to launch the Codespace.
-* **Kaggle account** (free): Needed to download the dataset used in Part 4.
 
 ### Nice to Have (Not Required)
 * Prior exposure to virtual machines or Docker.
@@ -85,8 +84,7 @@ apptainer exec test.sif echo "Setup check passed!"
 # 4. Clean up
 rm test.sif
 
-# 5. Download the dataset (see part4-pipeline/data/README.md for details)
-#    Then verify it's in place:
+# 5. Verify the dataset is present (ships with the repo)
 ls part4-pipeline/data/diabetes.csv
 ```
 
@@ -97,7 +95,7 @@ ls part4-pipeline/data/diabetes.csv
 | 1 | `apptainer version 1.x.x` |
 | 2 | `test.sif` file created (may take a minute) |
 | 3 | `Setup check passed!` |
-| 5 | File listed (after downloading from Kaggle) |
+| 5 | `part4-pipeline/data/diabetes.csv` listed |
 
 If any step fails, see the [detailed setup guide](setup/README.md) for troubleshooting.
 
