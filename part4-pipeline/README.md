@@ -112,11 +112,15 @@ View the summary statistics:
 cat output/summary_stats.txt
 ```
 
-Open the plot using your system's image viewer, or transfer it to your local machine if working on a remote cluster:
+Open the plot using your system's image viewer:
 
 ```bash
 # On macOS (if local):
 open output/bmi_vs_bp_plot.png
+
+# In GitHub Codespaces:
+# Click the file in the VS Code Explorer panel (left sidebar) under
+# part4-pipeline/output/bmi_vs_bp_plot.png — it will open in a preview tab.
 
 # From a remote cluster, use scp to copy to your local machine:
 # scp user@cluster:~/apptainer/part4-pipeline/output/bmi_vs_bp_plot.png .
