@@ -48,11 +48,11 @@ style: |
 
 By the end of this workshop, you will be able to:
 
-1. **Explain** containerization concepts and why Apptainer is used in HPC
-2. **Execute** Apptainer CLI commands to pull, explore, and run containers
-3. **Author** a Definition File to build a custom container image
-4. **Run** a reproducible biomedical data pipeline inside a container
-5. **Apply** reproducibility best practices for computational research
+1. Explain the core differences between containers and virtual machines, and why Apptainer is preferred over Docker in secure HPC environments.
+2. Execute fundamental Apptainer CLI commands to pull remote images, explore containers interactively, and run non-interactive commands.
+3. Construct an Apptainer Definition File (.def) to build a custom Linux environment containing specific biomedical libraries (e.g., pandas, matplotlib).
+4. Analyze a biomedical dataset by binding local data into a containerized pipeline and extracting reproducible, visualized results.
+5. Evaluate a research workflow’s reproducibility based on environment documentation, image portability, and data provenance.
 
 ---
 
