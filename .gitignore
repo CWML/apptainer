@@ -11,6 +11,9 @@ part4-pipeline/data/*.zip
 # Apptainer cache
 .apptainer/
 
+# Dev container
+.devcontainer/
+
 # Claude Code
 .claude/
 CLAUDE.md
