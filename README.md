@@ -129,6 +129,31 @@ apptainer/
 │   └── output/               # Directory for pipeline results
 └── part5-wrapup/             # Best practices and next steps
 ```
+## Next Steps and Resources
+
+### Apptainer Documentation
+- Official docs: https://apptainer.org/docs/
+- Definition File reference: https://apptainer.org/docs/user/main/definition_files.html
+
+### Docker Hub (as an image source)
+- Browse images: https://hub.docker.com/
+- Apptainer can pull from Docker Hub: `apptainer pull docker://image:tag`
+
+### Multi-container Workflows
+- For complex pipelines with multiple containers, look into workflow managers:
+  - [Nextflow](https://www.nextflow.io/) — supports Apptainer natively
+  - [Snakemake](https://snakemake.readthedocs.io/) — supports Apptainer natively
+
+### Reproducibility Frameworks
+- ENCORE: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE
+- The Turing Way: https://the-turing-way.netlify.app/
+
+### Yale HPC Resources
+- Yale Center for Research Computing Apptainer video: https://www.youtube.com/watch?v=lq_hDPMA9iA
+- Yale Center for Research Computing: https://research.computing.yale.edu/
+- YCRC documentation (clusters, software, storage): https://docs.ycrc.yale.edu/
+- YCRC training (instructor-led workshops and self-guided learning): https://research.computing.yale.edu/training-overview
+- For cluster-specific Apptainer guidance, contact the YCRC support team
 
 ## Citation
 

@@ -164,6 +164,7 @@ For long-term reproducibility, share the `.def` file alongside the `.sif` image.
 - The Turing Way: https://the-turing-way.netlify.app/
 
 ### Yale HPC Resources
+- Yale Center for Research Computing Apptainer video: https://www.youtube.com/watch?v=lq_hDPMA9iA
 - Yale Center for Research Computing: https://research.computing.yale.edu/
 - YCRC documentation (clusters, software, storage): https://docs.ycrc.yale.edu/
 - YCRC training (instructor-led workshops and self-guided learning): https://research.computing.yale.edu/training-overview
