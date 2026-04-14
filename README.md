@@ -47,8 +47,8 @@ By the end of this workshop, participants will be able to:
 3.  Wait for the environment to build (~3-5 minutes). 
 4.  *Note: No Linux experience is required for setup—the environment is ready in seconds.*
 
-### Option B: Your Institution's HPC Cluster
-If your university provides a shared Linux cluster (e.g., Yale’s Grace or McCleary):
+### Option B: YCRC  HPC Cluster
+On YCRC Cluster:
 1.  SSH into the cluster.
 2.  Load Apptainer: `module load apptainer`.
 3.  Clone this repo: `git clone https://github.com/j-demayo/apptainer.git`.
