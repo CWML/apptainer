@@ -11,9 +11,6 @@ part4-pipeline/data/*.zip
 # Apptainer cache
 .apptainer/
 
-# Dev container
-.devcontainer/
-
 # Claude Code
 .claude/
 CLAUDE.md
@@ -27,3 +24,4 @@ __pycache__/
 *.pyc
 instructor_note.md
 instructor-outline.md
+class-script.md

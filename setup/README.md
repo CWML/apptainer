@@ -12,9 +12,9 @@ This is the easiest path — works on **any operating system** (macOS, Windows, 
 2. Click the green **Code** button
 3. Select the **Codespaces** tab
 4. Click **Create codespace on main**
-5. Wait for the environment to build (~3-5 minutes on first launch)
+5. Wait for the codespace to open (usually about a minute)
 
-The setup script installs Apptainer and configures the environment automatically. When it finishes, you'll see a message confirming the Apptainer version.
+The codespace comes with Apptainer installed and the workshop's container images (`alpine`, `ubuntu:22.04`, `python:3.10-slim`) already downloaded, so the in-class `pull` and `build` steps don't wait on downloads. When the terminal opens, you'll see a message confirming the Apptainer version.
 
 ### Step 2: Verify the Setup
 
@@ -132,7 +132,7 @@ All five steps should complete without errors.
 
 | Issue | Solution |
 |-------|----------|
-| `command not found: apptainer` | On a cluster: `module load apptainer`. In Codespaces: wait for setup to finish. |
+| `command not found: apptainer` | On a cluster: `module load apptainer`. In Codespaces: wait for setup to finish, or use the install commands in Step 2. |
 | Permission denied on build | Use the `--fakeroot` flag: `apptainer build --fakeroot ...` |
 | Network errors during pull | On a cluster, try from a login node. In Codespaces, check your internet connection. |
 | Disk space errors | Check quota with `quota` or `df -h`. In Codespaces, clean cache: `apptainer cache clean` |

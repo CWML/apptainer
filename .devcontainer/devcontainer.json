@@ -1,0 +1,21 @@
+{
+    "name": "Apptainer workshop",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    // Apptainer needs FUSE and user namespaces, which Codespaces' default
+    // container sandbox blocks.
+    "privileged": true,
+    "remoteUser": "vscode",
+    "hostRequirements": {
+        "cpus": 2
+    },
+    // Runs during a prebuild, so its results are cached for students.
+    "updateContentCommand": "bash .devcontainer/prefetch-images.sh",
+    "postAttachCommand": "echo \"Ready: $(apptainer --version). Start with setup/README.md\"",
+    "customizations": {
+        "codespaces": {
+            "openFiles": ["setup/README.md"]
+        }
+    }
+}
