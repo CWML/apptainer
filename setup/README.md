@@ -8,7 +8,7 @@ This is the easiest path — works on **any operating system** (macOS, Windows, 
 
 ### Step 1: Launch the Codespace
 
-1. Go to the [workshop repository](https://github.com/j-demayo/apptainer) on GitHub
+1. Go to the [workshop repository](https://github.com/CWML/apptainer) on GitHub
 2. Click the green **Code** button
 3. Select the **Codespaces** tab
 4. Click **Create codespace on main**
@@ -61,7 +61,7 @@ apptainer --version
 ### Step 2: Clone the Repository
 
 ```bash
-git clone https://github.com/j-demayo/apptainer.git
+git clone https://github.com/CWML/apptainer.git
 cd apptainer
 ```
 
@@ -84,7 +84,7 @@ Follow the official installation guide: https://apptainer.org/docs/admin/main/in
 ### Step 2: Clone and Set Up
 
 ```bash
-git clone https://github.com/j-demayo/apptainer.git
+git clone https://github.com/CWML/apptainer.git
 cd apptainer
 mkdir -p part4-pipeline/output
 ```

@@ -51,7 +51,7 @@ By the end of this workshop, participants will be able to:
 On YCRC Cluster:
 1.  SSH into the cluster.
 2.  Load Apptainer: `module load apptainer`.
-3.  Clone this repo: `git clone https://github.com/j-demayo/apptainer.git`.
+3.  Clone this repo: `git clone https://github.com/CWML/apptainer.git`.
 
 ### Option C: Local Linux Machine or VM
 If you have a Linux workstation, [WSL2](https://learn.microsoft.com/en-us/windows/wsl/install) (Windows), or [Lima](https://lima-vm.io/) (macOS):
