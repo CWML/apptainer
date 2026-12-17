@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Pull the images the workshop uses into Apptainer's cache.
 # Runs as updateContentCommand, so a Codespaces prebuild keeps the cache and
-# students' `apptainer pull` / `apptainer build` steps start from cached layers.
+# students' `apptainer pull` steps are instant. (`apptainer build --fakeroot`
+# doesn't reuse this cache, so the part 3 base image isn't prefetched.)
 # The .sif files go to a temp folder and are deleted: students still create
 # their own in class, they just don't wait on the download.
 set -euo pipefail
@@ -9,7 +10,6 @@ set -euo pipefail
 images=(
     docker://alpine:latest        # setup check, part 2 exercise
     docker://ubuntu:22.04         # part 2
-    docker://python:3.10-slim     # base of part3-building/biomed-viz.def
 )
 
 tmp="$(mktemp -d)"

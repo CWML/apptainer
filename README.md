@@ -44,7 +44,7 @@ By the end of this workshop, participants will be able to:
 **The fastest way to get started.** Works on macOS, Windows, Linux, and Chromebooks via your browser.
 1.  Click the green **Code** button at the top of this repository.
 2.  Select the **Codespaces** tab and click **Create codespace on main**.
-3.  Wait for the codespace to open (usually about a minute). Apptainer is already installed and the workshop's container images are already downloaded.
+3.  Wait for the codespace to open (usually about a minute). Apptainer is already installed.
 4.  *Note: No Linux experience is required for setup.*
 
 ### Option B: YCRC  HPC Cluster

@@ -14,7 +14,7 @@ This is the easiest path — works on **any operating system** (macOS, Windows, 
 4. Click **Create codespace on main**
 5. Wait for the codespace to open (usually about a minute)
 
-The codespace comes with Apptainer installed and the workshop's container images (`alpine`, `ubuntu:22.04`, `python:3.10-slim`) already downloaded, so the in-class `pull` and `build` steps don't wait on downloads. When the terminal opens, you'll see a message confirming the Apptainer version.
+The codespace comes with Apptainer installed and the images used in the setup check and Part 2 (`alpine`, `ubuntu:22.04`) already downloaded. When the terminal opens, you'll see a message confirming the Apptainer version.
 
 ### Step 2: Verify the Setup
 
